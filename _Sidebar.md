@@ -1,8 +1,6 @@
-* [홈](https://github.com/codestates/local-festival/wiki)
+* [홈](https://github.com/robin14dev/local-festival/wiki)
 
-* 팀
-  - [Worklog](https://github.com/codestates/local-festival/wiki/%ED%8C%80%EC%9B%90-%EB%B3%84-%EC%9E%91%EC%97%85-%EB%AA%A9%EB%A1%9D)
-  - [Team Rule](https://github.com/codestates/local-festival/wiki/%EC%9E%91%EC%97%85-%EA%B7%9C%EC%B9%99)
+* [작업 규칙](https://github.com/robin14dev/local-festival/wiki/%EC%9E%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 
 
 * 기획
