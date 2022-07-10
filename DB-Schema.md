@@ -5,4 +5,3 @@
 
 [dbdiagram.io](https://dbdiagram.io/d/62c9109bcc1bc14cc58563c1)
 
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/62c9109bcc1bc14cc58563c1'> </iframe>
