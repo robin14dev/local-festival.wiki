@@ -1,7 +1,18 @@
 # DB Schema
 
+<details>
+<summary>토글 접기/펼치기</summary>
+<div markdown="1">
+<details>
+<summary>여기를 눌러주세요</summary>
+<div markdown="1">       
 
-![local-festival-refactoring (1)](https://user-images.githubusercontent.com/95751232/178422953-9e5192c5-1b1d-4418-91d0-059320a97540.png)
+😎숨겨진 내용😎
+
+</div>
+</details>
+</div>
+</details>
 
 
 [dbdiagram.io](https://dbdiagram.io/d/62c9109bcc1bc14cc58563c1)
