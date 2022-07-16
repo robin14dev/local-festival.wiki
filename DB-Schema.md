@@ -3,15 +3,8 @@
 <details>
 <summary>history</summary>
 <div markdown="1">
- - <details>
-   <summary>20220712</summary>
-   <div markdown="1">       
-
-   😎숨겨진 내용😎
-
-   </div>
-   </details>
-</div>
+ - 20220712
+   - ![dd](https://user-images.githubusercontent.com/95751232/179341781-7a1cb5cc-d329-4af1-9762-3e78640d174e.png)
 </details>
 
 
