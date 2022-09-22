@@ -7,19 +7,19 @@
  - [ ] refresh token (B)
 
 ## 전체
- - [ ] ContextAPI (F)
+ - [x] ContextAPI (F)
  - [ ] 로딩페이지 (F)
  - [x] 반응형 (F)
 
 ## Mainpage
- - [ ] 비회원일때도 찜기능 나타나게 해서 로그인 유도 기능 (F)
+ - [x] 비회원일때도 찜기능 나타나게 해서 로그인 유도 기능 (F)
  - [ ] 무한스크롤 (F)
  - [ ] 필터링 에러 수정 (F)
 
 ## ReviewPage
- - [ ] CRUD (B)
+ - [x] CRUD (B)
  - [ ] 페이지네이션 (F)
- - [ ] 별점 에러 수정 (F)
+ - [x] 별점 에러 수정 (F)
 ## MyPage
  - [X] 찜기능 (B)
 
