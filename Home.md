@@ -1,13 +1,10 @@
-Welcome to the local-festival wiki!
+<img src="https://user-images.githubusercontent.com/95751232/201858029-44889b63-f779-40de-90c7-3c0c3d36c567.png" width="200" height="auto">
 
-# 프로젝트 소개 : 
-## LOGO
-![image](https://user-images.githubusercontent.com/89372010/174618430-37bbec37-3770-49ff-95cf-a553e57fccb2.png)
 
 
 ## About
 주말에 어디갈지 고민이신 분들에게 지역축제를 한 눈에 알 수 있게 도와주는 
-local-festival(aka.나가노라)을 추천합니다.
+local-festival(aka.LOCO)을 추천합니다.
 
 날짜별 지역별로 관심있는 지역축제를 검색해보고,
 가고 싶은 지역축제가 있다면 찜기능을 사용해서 기록할 수 있습니다.
