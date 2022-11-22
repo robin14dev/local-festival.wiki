@@ -5,7 +5,6 @@
 
 * 기획
 
-  - [Requirements](https://github.com/robin14dev/local-festival/wiki/Requirements)
   - [DB schema](https://github.com/robin14dev/local-festival/wiki/DB-Schema)
   - [Final App View](https://github.com/robin14dev/local-festival/wiki/Final-App-View)
   - [API](https://github.com/robin14dev/local-festival/wiki/API-Documents)
