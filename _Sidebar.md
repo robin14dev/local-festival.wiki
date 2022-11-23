@@ -6,7 +6,6 @@
 * 기획
 
   - [DB schema](https://github.com/robin14dev/local-festival/wiki/DB-Schema)
-  - [Final App View](https://github.com/robin14dev/local-festival/wiki/Final-App-View)
   - [API](https://github.com/robin14dev/local-festival/wiki/API-Documents)
   - [FlowChart](https://github.com/robin14dev/local-festival/wiki/Flow-Chart)
 
